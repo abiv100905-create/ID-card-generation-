@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Login | AIGONIC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-page">
+  <a href="home.html" class="back-link">← Back to Home</a>
+
+  <main class="auth-card">
+    <div class="auth-icon">E</div>
+    <span class="tag">EMPLOYEE PORTAL</span>
+    <h1>Welcome Back</h1>
+    <p class="muted">Login to access your employee dashboard.</p>
+
+    <form id="employeeLoginForm">
+      <label>Employee Username</label>
+      <input id="employeeUsername" type="text" required placeholder="Enter username">
+
+      <label>Password</label>
+      <input id="employeePassword" type="password" required placeholder="Enter password">
+
+      <button class="btn full-btn" type="submit">Login to My Account</button>
+      <p id="employeeLoginMessage" class="message"></p>
+    </form>
+    <p class="auth-bottom">Your employee account is provided by your company.</p>
+  </main>
+</body>
+</html>

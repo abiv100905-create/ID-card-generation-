@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
+openpyxl
+pydantic[email]

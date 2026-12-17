@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Dashboard | AIGONIC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <aside class="sidebar">
+    <a href="home.html" class="logo">AIGONIC<span>.</span></a>
+    <p class="sidebar-label">EMPLOYEE MENU</p>
+    <a class="side-link active" href="employee-dashboard.html">▦ My Dashboard</a>
+    <a class="side-link" href="#employeeDetails">＋ My Details</a>
+    <a class="side-link" href="#myCard">▣ My ID Card</a>
+    <button id="employeeLogout" class="logout-btn">↪ Logout</button>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div>
+        <span class="tag">EMPLOYEE PORTAL</span>
+        <h1>My Dashboard</h1>
+        <p class="muted">Manage your personal details and employee ID card.</p>
+      </div>
+      <div class="profile-chip">My Workspace</div>
+    </header>
+
+    <section class="employee-welcome">
+      <div>
+        <h2>Welcome to AIGONIC!</h2>
+        <p>Complete your employee information to generate your digital ID card.</p>
+      </div>
+      <div class="welcome-symbol">A</div>
+    </section>
+
+    <section class="content-grid">
+      <div class="content-card" id="employeeDetails">
+        <span class="tag">PROFILE INFORMATION</span>
+        <h2>My Employee Details</h2>
+
+        <form id="employeeDetailsForm">
+          <label>Full Name</label>
+          <input id="employeeName" required placeholder="Enter your full name">
+
+          <label>Position</label>
+          <input id="employeePosition" required placeholder="Your job position">
+
+          <label>Joining Year</label>
+          <input id="joiningYear" type="number" min="2000" max="2100" required placeholder="2026">
+
+          <label>Date of Birth</label>
+          <input id="dob" type="date" required>
+
+          <label>Phone Number</label>
+          <input id="phoneNumber" required placeholder="Enter phone number">
+
+          <label>Address</label>
+          <textarea id="employeeAddress" required placeholder="Enter your address"></textarea>
+
+          <label>Additional Information</label>
+          <textarea id="additionalContent" placeholder="Optional information"></textarea>
+
+          <button type="submit" class="btn full-btn">Generate My ID Card</button>
+          <p id="generateMessage" class="message"></p>
+        </form>
+      </div>
+
+      <div class="content-card" id="myCard">
+        <span class="tag">DIGITAL IDENTITY</span>
+        <h2>My ID Card</h2>
+        <p class="muted">Your personal employee ID card will appear here.</p>
+
+        <div class="id-card" id="idCard">
+          <div class="id-card-header">
+            <h2>AIGONIC<span>.</span></h2>
+            <small>EMPLOYEE IDENTITY CARD</small>
+          </div>
+          <div class="id-card-body">
+            <div class="avatar-placeholder">A</div>
+            <h2 id="cardName">Employee Name</h2>
+            <p id="cardPosition">Job Position</p>
+            <div class="id-number" id="cardEmployeeId">AIG-000000</div>
+            <p>Joining Year: <span id="cardYear">----</span></p>
+          </div>
+          <div class="id-card-footer">OFFICIAL EMPLOYEE ID</div>
+        </div>
+
+        <button id="printCard" class="btn full-btn">Print My ID Card</button>
+        <p id="cardMessage" class="message"></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

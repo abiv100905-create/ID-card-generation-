@@ -1,0 +1,34 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | AIGONIC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="auth-page">
+  <a href="home.html" class="back-link">← Back to Home</a>
+
+  <main class="auth-card">
+    <div class="auth-icon">A</div>
+    <span class="tag">ADMINISTRATION</span>
+    <h1>Admin Login</h1>
+    <p class="muted">Sign in to manage employee records.</p>
+
+    <form id="adminLoginForm">
+      <label>Admin Username</label>
+      <input id="adminUsername" type="text" required placeholder="Enter username">
+
+      <label>Password</label>
+      <input id="adminPassword" type="password" required placeholder="Enter password">
+
+      <button class="btn full-btn" type="submit">Login to Dashboard</button>
+      <p id="adminLoginMessage" class="message"></p>
+    </form>
+    <p class="auth-bottom">Authorized administrators only.</p>
+  </main>
+</body>
+</html>

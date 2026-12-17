@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | AIGONIC</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <aside class="sidebar">
+    <a href="home.html" class="logo">AIGONIC<span>.</span></a>
+    <p class="sidebar-label">ADMIN MENU</p>
+    <a class="side-link active" href="admin-dashboard.html">▦ Dashboard</a>
+    <a class="side-link" href="#createAccount">＋ Create Account</a>
+    <a class="side-link" href="#employeeRecords">▤ Employee Records</a>
+    <button id="adminLogout" class="logout-btn">↪ Logout</button>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div>
+        <span class="tag">ADMINISTRATION</span>
+        <h1>Admin Dashboard</h1>
+        <p class="muted">Manage your organization's employee identity records.</p>
+      </div>
+      <div class="profile-chip">Administrator</div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>Total Employees</span>
+        <h2 id="employeeCount">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>System</span>
+        <h2>Active</h2>
+      </div>
+      <div class="stat-card">
+        <span>Access</span>
+        <h2>Admin</h2>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="content-card" id="createAccount">
+        <span class="tag">NEW EMPLOYEE</span>
+        <h2>Create Employee Account</h2>
+        <p class="muted">Create login credentials for a new employee.</p>
+
+        <form id="createAccountForm">
+          <label>Username</label>
+          <input id="newUsername" required placeholder="Employee username">
+
+          <label>Email Address</label>
+          <input id="newEmail" type="email" required placeholder="Employee email">
+
+          <label>Temporary Password</label>
+          <input id="newPassword" type="password" required minlength="8" placeholder="Minimum 8 characters">
+
+          <button class="btn full-btn" type="submit">Create Employee Account</button>
+          <p id="accountMessage" class="message"></p>
+        </form>
+      </div>
+
+      <div class="content-card">
+        <span class="tag">REPORTS</span>
+        <h2>Employee Reports</h2>
+        <p class="muted">View company employee records and export them to Excel.</p>
+        <button id="refreshEmployees" class="btn full-btn">Refresh Employee Records</button>
+        <button id="exportExcel" class="btn btn-outline full-btn">Download Excel Report</button>
+        <p id="exportMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section class="content-card records-card" id="employeeRecords">
+      <div class="section-heading">
+        <div>
+          <span class="tag">DATABASE RECORDS</span>
+          <h2>All Employees</h2>
+        </div>
+        <span class="record-label">Admin access only</span>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Employee ID</th>
+              <th>Name</th>
+              <th>Position</th>
+              <th>Joining Year</th>
+              <th>Phone</th>
+            </tr>
+          </thead>
+          <tbody id="employeeTable">
+            <tr><td colspan="5">Loading employee records...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="recordsMessage" class="message"></p>
+    </section>
+  </main>
+</body>
+</html>
